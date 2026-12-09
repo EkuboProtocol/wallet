@@ -33,18 +33,6 @@ id = "RUSTSEC-2026-0192"
 ignoreUntil = 2027-02-15
 reason = "Informational unmaintained notice for transitive ttf-parser; migrate the font stack before this exception expires."
 
-# deps.dev had not yet indexed these exact crates.io snapshots when they were
-# pinned, although earlier versions of the same crates resolve to Apache-2.0
-# there and their published manifests declare Apache-2.0. Keep that evidence
-# explicit and short-lived instead of allowing every package with UNKNOWN
-# metadata; drop it once deps.dev reports the pinned versions.
-[[PackageOverrides]]
-name = "gpui-base|gpui-component(-macros)?|gpui-kit-assets|gpui-pre(-[a-z-]+)?"
-nameIsRegex = true
-license.override = ["Apache-2.0"]
-effectiveUntil = 2026-11-30
-reason = "The exact pinned crates.io manifest declares Apache-2.0; deps.dev has no matching package-version record yet."
-
 # OSV-Scanner's allowlist accepts SPDX license identifiers but not standalone
 # exception identifiers. LLVM-exception only relaxes Apache-2.0's conditions,
 # so normalize this one exact package to its underlying allowed license.
