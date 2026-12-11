@@ -16,7 +16,7 @@ command-line, terminal, or webview mode.
 > before using either build with valuable accounts.
 
 User-facing installation and usage documentation lives at
-[docs.ekubo.org/wallet](https://docs.ekubo.org/wallet). This repository retains
+[ekubo.org/docs/wallet](https://ekubo.org/docs/wallet/). This repository retains
 the source, build instructions, and implementation-specific security
 documentation.
 
